@@ -6,3 +6,4 @@ I currently have over 200 activities in Streamline, and the documentation for th
 
 Microsoft® Windows™ desktop suite of applications, developed using Microsoft® WPF technology, based on .Net Framework™ 4.8, written in C# 7.3. The application depends on Microsoft® SQL Server™ RDBMS, current version 2019. Each product has been designed to run on a standard Windows™ desktop, and a server is not necessarily required.
 
+A full description of Streamline can be viewed on my [website](http://www.philipchapman.me.uk/).
