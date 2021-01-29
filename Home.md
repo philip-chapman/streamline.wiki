@@ -4,7 +4,7 @@ Microsoft® Windows™ desktop suite of applications, developed using Microsoft�
 
 Developing the list of activities is a forever ending task, some of which mimic methods found in the .Net Framework, and others that are of a high-level. As time progresses activities can be tailored to each potential client, reducing the complexity of the workflow diagram by developing activities containing multiple tailored methods.
 
-Activities can have any number of properties assigned to them, depending on their purpose. Properties can be either required or optional, so the user does necessarily have to assigned values to all properties. Click here to view a list of activities currently available in Streamline.
+Activities can have any number of properties assigned to them, depending on their purpose. Properties can be either required or optional, so the user does necessarily have to assigned values to all properties. Click [here ](http://www.philipchapman.me.uk/wp-content/uploads/2021/27/Streamline%20Activities.html)to view a list of activities currently available in Streamline.
 
 The user can create ‘symbols’ that can be assigned to the properties attached to activities. These symbols contain values that are either passed into activities or used to retrieve values that activities have manipulated.
 
